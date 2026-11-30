@@ -1,0 +1,7 @@
+{
+  "reference_month": "2026-11",
+  "scheduled_release_at": "2026-12-04T13:30:00Z",
+  "experiment": "payroll-weight-revision-2026-11",
+  "recorded_at": "2026-11-30T22:42:41.725895Z",
+  "reason": "November 24-27 issuance window closed without an eligible Phase 5: required native full-snapshot intake gate and validation execution unavailable. No pair registered; no retroactive forecast."
+}
