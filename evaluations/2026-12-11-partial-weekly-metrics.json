@@ -1,0 +1,509 @@
+{
+  "schema": "connector-partial-weekly-review-v1",
+  "prepublication_snapshot": "8f34adf875af6f0a4c3f34a0a4925905555ca1f9",
+  "repo_b_code_snapshot": "48d2767fe849f961c2860af224a88951ee38efc3",
+  "ledger_blob": "85a67ff80a3375e46f7e337b60df4e6e2cb8e225",
+  "rows": 35,
+  "probability": {
+    "n": 31,
+    "brier": 0.2184935483870968,
+    "log": 0.6273720669655252,
+    "ids": [
+      "P000001",
+      "P000010",
+      "P000011",
+      "P000012",
+      "P000013",
+      "P000002",
+      "P000015",
+      "P000016",
+      "P000017",
+      "P000018",
+      "P000014",
+      "P000019",
+      "P000021",
+      "P000020",
+      "P000022",
+      "P000024",
+      "P000026",
+      "P000025",
+      "P000003",
+      "P000028",
+      "P000023",
+      "P000027",
+      "P000030",
+      "P000031",
+      "P000029",
+      "P000033",
+      "P000034",
+      "P000004",
+      "P000035",
+      "P000036",
+      "P000037"
+    ]
+  },
+  "excluded_probability_ids": [
+    "P000006",
+    "P000007",
+    "P000009",
+    "P000008"
+  ],
+  "mismatch_ids": [],
+  "mean_p": 0.48612903225806464,
+  "event_rate": 0.45161290322580644,
+  "compression_n": 23,
+  "bins": [
+    {
+      "hi": 0.2,
+      "n": 0,
+      "p": null,
+      "y": null
+    },
+    {
+      "hi": 0.4,
+      "n": 8,
+      "p": 0.345,
+      "y": 0.125
+    },
+    {
+      "hi": 0.6,
+      "n": 21,
+      "p": 0.5252380952380953,
+      "y": 0.5714285714285714
+    },
+    {
+      "hi": 0.8,
+      "n": 2,
+      "p": 0.64,
+      "y": 0.5
+    },
+    {
+      "hi": 1,
+      "n": 0,
+      "p": null,
+      "y": null
+    }
+  ],
+  "earliest10": {
+    "n": 10,
+    "brier": 0.21474,
+    "log": 0.621653798471185,
+    "ids": [
+      "P000001",
+      "P000010",
+      "P000011",
+      "P000012",
+      "P000013",
+      "P000002",
+      "P000015",
+      "P000016",
+      "P000017",
+      "P000018"
+    ]
+  },
+  "latest10": {
+    "n": 10,
+    "brier": 0.22810000000000005,
+    "log": 0.6473043606938007,
+    "ids": [
+      "P000027",
+      "P000030",
+      "P000031",
+      "P000029",
+      "P000033",
+      "P000034",
+      "P000004",
+      "P000035",
+      "P000036",
+      "P000037"
+    ]
+  },
+  "neutral_brier_skill": 0.12602580645161277,
+  "neutral_log_skill": 0.09489343019657814,
+  "spx": {
+    "n": 8,
+    "mae": 87.54124999999999,
+    "no_change_mae": 66.445,
+    "skill": -0.31749943562344796
+  },
+  "interval_flags": {
+    "n": 31,
+    "hits": 28
+  },
+  "unchanged_ledger_bootstrap": {
+    "source": "reports/2026-11-27-partial-weekly-review.json",
+    "iid": [
+      0.1901741935483871,
+      0.24737741935483876
+    ],
+    "cluster": [
+      0.18505714285714286,
+      0.24703823529411775
+    ],
+    "clusters": 26,
+    "draws": 20000,
+    "seed": 20260908,
+    "rerun": false
+  },
+  "cohort": {
+    "planned": 12,
+    "missed": 1,
+    "registered": 0,
+    "scored": 0,
+    "upcoming": 11,
+    "paired_losses": null,
+    "first_release_jobs": -6000,
+    "first_release_event": false,
+    "observation_only": true
+  },
+  "native_intake": false,
+  "native_repo_b": false,
+  "learning": "not demonstrated; descriptive only",
+  "probability_rows": [
+    {
+      "id": "P000001",
+      "p": 0.49,
+      "y": 0,
+      "brier": 0.24009999999999998,
+      "log": 0.6733445532637656,
+      "target": "SPX",
+      "horizon": "1d",
+      "created": "2026-08-08T10:30:00-04:00"
+    },
+    {
+      "id": "P000010",
+      "p": 0.47,
+      "y": 0,
+      "brier": 0.22089999999999999,
+      "log": 0.6348782724359695,
+      "target": "SPX",
+      "horizon": "1d",
+      "created": "2026-08-10T17:05:00-04:00"
+    },
+    {
+      "id": "P000011",
+      "p": 0.52,
+      "y": 1,
+      "brier": 0.2304,
+      "log": 0.6539264674066639,
+      "target": "SPX",
+      "horizon": "1d",
+      "created": "2026-08-11T17:03:43-04:00"
+    },
+    {
+      "id": "P000012",
+      "p": 0.55,
+      "y": 1,
+      "brier": 0.20249999999999996,
+      "log": 0.5978370007556204,
+      "target": "US_CPI_HEADLINE_YOY_JUL_2026",
+      "horizon": "event",
+      "created": "2026-08-11T17:03:43-04:00"
+    },
+    {
+      "id": "P000013",
+      "p": 0.51,
+      "y": 1,
+      "brier": 0.24009999999999998,
+      "log": 0.6733445532637656,
+      "target": "SPX",
+      "horizon": "1d",
+      "created": "2026-08-12T17:54:19-04:00"
+    },
+    {
+      "id": "P000002",
+      "p": 0.52,
+      "y": 1,
+      "brier": 0.2304,
+      "log": 0.6539264674066639,
+      "target": "SPX",
+      "horizon": "1w",
+      "created": "2026-08-08T10:30:00-04:00"
+    },
+    {
+      "id": "P000015",
+      "p": 0.57,
+      "y": 0,
+      "brier": 0.32489999999999997,
+      "log": 0.8439700702945289,
+      "target": "US_INDUSTRIAL_PRODUCTION_MOM_JUL_2026",
+      "horizon": "event",
+      "created": "2026-08-14T17:25:18-04:00"
+    },
+    {
+      "id": "P000016",
+      "p": 0.58,
+      "y": 1,
+      "brier": 0.17640000000000003,
+      "log": 0.5447271754416722,
+      "target": "US_10Y_TREASURY_CONSTANT_MATURITY_2026-08-18",
+      "horizon": "1d",
+      "created": "2026-08-17T17:37:38-04:00"
+    },
+    {
+      "id": "P000017",
+      "p": 0.36,
+      "y": 0,
+      "brier": 0.1296,
+      "log": 0.4462871026284195,
+      "target": "US_INITIAL_JOBLESS_CLAIMS_WEEK_ENDING_2026-08-15",
+      "horizon": "event",
+      "created": "2026-08-18T17:18:59-04:00"
+    },
+    {
+      "id": "P000018",
+      "p": 0.39,
+      "y": 0,
+      "brier": 0.1521,
+      "log": 0.4942963218147801,
+      "target": "US_10Y_CMT_2026-08-20",
+      "horizon": "1d",
+      "created": "2026-08-19T17:34:00-04:00"
+    },
+    {
+      "id": "P000014",
+      "p": 0.49,
+      "y": 0,
+      "brier": 0.24009999999999998,
+      "log": 0.6733445532637656,
+      "target": "SPX",
+      "horizon": "1w",
+      "created": "2026-08-14T17:25:18-04:00"
+    },
+    {
+      "id": "P000019",
+      "p": 0.56,
+      "y": 0,
+      "brier": 0.31360000000000005,
+      "log": 0.8209805520698303,
+      "target": "SP_GLOBAL_US_MANUFACTURING_PMI_FLASH_AUG_2026",
+      "horizon": "event",
+      "created": "2026-08-20T17:03:00-04:00"
+    },
+    {
+      "id": "P000021",
+      "p": 0.36,
+      "y": 0,
+      "brier": 0.1296,
+      "log": 0.4462871026284195,
+      "target": "US_CORE_PCE_MOM_JUL_2026_FIRST_RELEASE",
+      "horizon": "event",
+      "created": "2026-08-24T17:36:26-04:00"
+    },
+    {
+      "id": "P000020",
+      "p": 0.57,
+      "y": 0,
+      "brier": 0.32489999999999997,
+      "log": 0.8439700702945289,
+      "target": "US_WEEKLY_CLAIMS_JOINT_FLOW_TEST_2026_08_27",
+      "horizon": "event",
+      "created": "2026-08-21T17:24:57-04:00"
+    },
+    {
+      "id": "P000022",
+      "p": 0.47,
+      "y": 1,
+      "brier": 0.28090000000000004,
+      "log": 0.7550225842780328,
+      "target": "US_10Y_CMT_2026_08_28_POST_JACKSON_HOLE",
+      "horizon": "1d",
+      "created": "2026-08-27T17:34:30-04:00"
+    },
+    {
+      "id": "P000024",
+      "p": 0.42,
+      "y": 0,
+      "brier": 0.17639999999999997,
+      "log": 0.5447271754416719,
+      "target": "US_ISM_MANUFACTURING_PMI_AUG_2026_FIRST_RELEASE",
+      "horizon": "1d",
+      "created": "2026-08-31T17:12:44-04:00"
+    },
+    {
+      "id": "P000026",
+      "p": 0.23,
+      "y": 0,
+      "brier": 0.0529,
+      "log": 0.2613647641344075,
+      "target": "US_INITIAL_JOBLESS_CLAIMS_WEEK_ENDED_2026_08_29_FIRST_RELEASE",
+      "horizon": "15h12m",
+      "created": "2026-09-02T17:17:57-04:00"
+    },
+    {
+      "id": "P000025",
+      "p": 0.32,
+      "y": 0,
+      "brier": 0.1024,
+      "log": 0.3856624808119848,
+      "target": "US_EMPLOYMENT_SITUATION_AUG_2026_FIRST_RELEASE",
+      "horizon": "3d",
+      "created": "2026-09-01T17:47:13-04:00"
+    },
+    {
+      "id": "P000003",
+      "p": 0.54,
+      "y": 0,
+      "brier": 0.2916,
+      "log": 0.7765287894989964,
+      "target": "SPX",
+      "horizon": "1m",
+      "created": "2026-08-08T10:30:00-04:00"
+    },
+    {
+      "id": "P000028",
+      "p": 0.53,
+      "y": 1,
+      "brier": 0.22089999999999999,
+      "log": 0.6348782724359695,
+      "target": "US_PPI_FINAL_DEMAND_MOM_AUG_2026_FIRST_RELEASE",
+      "horizon": "2d",
+      "created": "2026-09-08T17:50:37-04:00"
+    },
+    {
+      "id": "P000023",
+      "p": 0.54,
+      "y": 1,
+      "brier": 0.21159999999999995,
+      "log": 0.616186139423817,
+      "target": "US_CORE_CPI_MOM_AUG_2026_FIRST_RELEASE",
+      "horizon": "14d",
+      "created": "2026-08-28T18:07:44-04:00"
+    },
+    {
+      "id": "P000027",
+      "p": 0.58,
+      "y": 1,
+      "brier": 0.17640000000000003,
+      "log": 0.5447271754416722,
+      "target": "FOMC_SEP_2026_POLICY_DECISION",
+      "horizon": "12d",
+      "created": "2026-09-04T17:21:38-04:00"
+    },
+    {
+      "id": "P000030",
+      "p": 0.62,
+      "y": 0,
+      "brier": 0.3844,
+      "log": 0.9675840262617056,
+      "target": "US_CORE_PCE_MOM_AUG_2026_FIRST_RELEASE",
+      "horizon": "2d",
+      "created": "2026-09-28T21:38:27Z"
+    },
+    {
+      "id": "P000031",
+      "p": 0.57,
+      "y": 1,
+      "brier": 0.18490000000000004,
+      "log": 0.5621189181535413,
+      "target": "US_NONFARM_PAYROLL_MOM_SEP_2026_FIRST_RELEASE",
+      "horizon": "3d",
+      "created": "2026-09-29T21:12:15Z"
+    },
+    {
+      "id": "P000029",
+      "p": 0.66,
+      "y": 1,
+      "brier": 0.11559999999999998,
+      "log": 0.4155154439616658,
+      "target": "US_CPI_HEADLINE_MOM_SEP_2026_FIRST_RELEASE",
+      "horizon": "26d",
+      "created": "2026-09-18T22:01:14Z"
+    },
+    {
+      "id": "P000033",
+      "p": 0.56,
+      "y": 1,
+      "brier": 0.19359999999999997,
+      "log": 0.579818495252942,
+      "target": "US_CORE_PCE_MOM_SEP_2026_FIRST_RELEASE",
+      "horizon": "6d",
+      "created": "2026-10-23T21:48:51.739Z"
+    },
+    {
+      "id": "P000034",
+      "p": 0.4,
+      "y": 1,
+      "brier": 0.36,
+      "log": 0.916290731874155,
+      "target": "US_NONFARM_PAYROLL_MOM_OCT_2026_FIRST_RELEASE",
+      "horizon": "8d",
+      "created": "2026-10-29T21:51:14.449Z"
+    },
+    {
+      "id": "P000004",
+      "p": 0.55,
+      "y": 0,
+      "brier": 0.30250000000000005,
+      "log": 0.7985076962177717,
+      "target": "SPX",
+      "horizon": "3m",
+      "created": "2026-08-08T10:30:00-04:00"
+    },
+    {
+      "id": "P000035",
+      "p": 0.3,
+      "y": 0,
+      "brier": 0.09,
+      "log": 0.35667494393873245,
+      "target": "US_CORE_CPI_MOM_OCT_2026_FIRST_RELEASE",
+      "horizon": "4d",
+      "created": "2026-11-06T22:54:32.435Z"
+    },
+    {
+      "id": "P000036",
+      "p": 0.44,
+      "y": 1,
+      "brier": 0.31360000000000005,
+      "log": 0.8209805520698302,
+      "target": "US_PPI_FINAL_DEMAND_EX_FOOD_ENERGY_TRADE_MOM_OCT_2026_FIRST_RELEASE",
+      "horizon": "3d",
+      "created": "2026-11-10T22:33:12.670Z"
+    },
+    {
+      "id": "P000037",
+      "p": 0.4,
+      "y": 0,
+      "brier": 0.16000000000000003,
+      "log": 0.5108256237659907,
+      "target": "US_CORE_PCE_MOM_OCT_2026_FIRST_RELEASE",
+      "horizon": "12d",
+      "created": "2026-11-13T22:18:40.858Z"
+    }
+  ],
+  "analysis_code_snapshot": "48d2767fe849f961c2860af224a88951ee38efc3",
+  "primary_ledger_unchanged": true,
+  "limitations": [
+    "Connector-side arithmetic only; native intake and Repo B validators not executed",
+    "Bootstrap and component sharpness carried forward from identical ledger; no new independent statistical validation",
+    "Resolution-order windows heterogeneous and not matched vintages",
+    "No model update or new registered forecast; no learning certification"
+  ],
+  "review_date": "2026-12-11",
+  "new_resolutions": 0,
+  "new_forecasts": 0,
+  "prior_metrics_source": "reports/2026-12-04-partial-weekly-review.json",
+  "recomputed_today": [
+    "Brier",
+    "log loss",
+    "calibration bins",
+    "SPX paired MAE",
+    "ledger interval flags",
+    "early/late resolution order"
+  ],
+  "unchanged_ledger": true,
+  "model_version": "0.2.21",
+  "weights": {
+    "H001": 0.39,
+    "H002": 0.1,
+    "H003": 0.39,
+    "H004": 0.12
+  },
+  "evidence_screen_window": {
+    "after": "2026-12-10T22:10:47Z",
+    "through": "2026-12-11T22:33:57Z"
+  },
+  "canonical_model_cutoff": "2026-11-20T22:41:00.478Z",
+  "intake_path_sha_pairs": 563,
+  "intake_tree_unchanged": true
+}
