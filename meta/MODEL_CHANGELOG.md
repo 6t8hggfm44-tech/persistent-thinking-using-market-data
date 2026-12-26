@@ -217,3 +217,9 @@ P000034 objectively scored before evidence interpretation: October total nonfarm
 ## 2026-12-26 — Prospective user-directed structural assumption (effective 2027-01-01)
 - Adopted [Fortress America 2027](../world_model/assumptions/FORTRESS_AMERICA_2027.md) as a shared conditioning assumption, not a fifth hypothesis or a validated economic finding. Operating Protocol links it for subsequent cycles.
 - This is a prospective research-design instruction, not a scored-error-driven model revision. No change to v0.2.21 weights, graph, cutoff, original forecasts, score ledger, or frozen benchmarks. Formal quantitative implementation remains subject to existing scoring and validation gates; no learning credit claimed.
+
+## 2026-12-26 — Expanded 2027 structural baseline (effective 2027-01-01)
+
+By user direction, the [2027 baseline](../world_model/assumptions/FORTRESS_AMERICA_2027.md#strategic-assumptions-for-2027) now covers Arsenal America, a renewed Monroe Doctrine, emerging great-power spheres and SpaceX as strategic infrastructure. Demographics become a required input to relevant estimates. Test relative cost-of-capital advantage across countries and among firms within the same industry under inflation and restrictive monetary policy. The Operating Protocol specifies how to challenge these assumptions and track forecast effects.
+
+This prospective research-design change responds to the user's strategic questions. No scored error motivated it. It carries no predictive credit and leaves v0.2.21, hypothesis weights, graph, evidence cutoff, all registered forecasts, payroll comparison, scores and schedules unchanged.

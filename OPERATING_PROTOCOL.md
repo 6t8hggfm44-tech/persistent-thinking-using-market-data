@@ -142,3 +142,9 @@ Before each phase's canonical publication, preserve its complete generated origi
 
 ## 2027 structural baseline (effective 2027-01-01)
 At each existing cycle from January 1, 2027, read and apply [Fortress America structural baseline](world_model/assumptions/FORTRESS_AMERICA_2027.md) as a shared, contestable conditioning assumption, subject to all existing Auditor, intake, Skeptic, validation, immutable forecast and publication gates. No schedule change or retrospective application. Record contrary evidence and test incremental predictive value prospectively; do not change frozen payroll-pair definitions.
+
+From the same effective date, apply the [expanded strategic assumptions](world_model/assumptions/FORTRESS_AMERICA_2027.md#strategic-assumptions-for-2027) within the existing phases.
+
+- In Phase 2, distinguish defense production (Arsenal America), US hemispheric policy (renewed Monroe Doctrine), wider great-power spheres of influence and SpaceX's role in industrial capacity and communications. Track shared sources and policy implementation separately from economic outcomes.
+- In Phases 3–5, use demographics as a required starting point for relevant estimates. Test relative US financing conditions across countries and selective access to capital within industries during inflation and monetary restraint. Record the strongest alternative, timing and incremental impact, including zero or uncertain effects. Preserve the frozen payroll design.
+- At Friday reviews flag contrary evidence and at month-end assess each channel against outcomes and available matched comparisons. Keep these assessments subject to the existing validation and learning standards.
