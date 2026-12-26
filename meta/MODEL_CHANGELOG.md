@@ -213,3 +213,7 @@ P000034 objectively scored before evidence interpretation: October total nonfarm
 - Skeptic preserved competing soft-landing/inflation regimes against headline CPI +.4, core +.3, easing services and stagnant real earnings. **No weights or causal graph changes**: v0.2.21 H001 .39 / H002 .10 / H003 .39 / H004 .12. Payroll/S&P failures retained, no post-hoc reinterpretation.
 - P000036 is the single newly registered prospective intermediate producer-price test, first BLS Nov13 October PPI ex food/energy/trade >=.5 p=.44, point .4, nominal 80% [0,.9], Sept .5 and Aug/Sep .4 frozen points; no trading.
 - n29 binary <30 precommitted learning minimum. Repo B Python/primary Python intake checker did not execute; Git-connected score and intake-key parity are partial, not full native validation. No Universal truth write.
+
+## 2026-12-26 — Prospective user-directed structural assumption (effective 2027-01-01)
+- Adopted [Fortress America 2027](../world_model/assumptions/FORTRESS_AMERICA_2027.md) as a shared conditioning assumption, not a fifth hypothesis or a validated economic finding. Operating Protocol links it for subsequent cycles.
+- This is a prospective research-design instruction, not a scored-error-driven model revision. No change to v0.2.21 weights, graph, cutoff, original forecasts, score ledger, or frozen benchmarks. Formal quantitative implementation remains subject to existing scoring and validation gates; no learning credit claimed.
